@@ -4,6 +4,21 @@
   https://evm-chains-info.humaninstrumentalityproject.org)
 manuals.
 
+The manuals in HTML format are published on
+[`evm-chains-info.man.humaninstrumentalityproject.org`](
+  https://evm-chains-info.man.humaninstrumentalityproject.org).
+
+A mirror of the source code is on The Martian Company's
+Github on
+[`themartiancompany/evm-chains-info-man`](
+  https://github.com/themartiancompany/evm-chains-info-man).
+
+A mirror of the manuals in HTML format is on
+the repository's
+[Github pages](
+  https://themartiancompany.github.io/ur-man).
+
+
 ## Installation
 
 The manuals in this source repo
