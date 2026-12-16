@@ -22,6 +22,9 @@
    Public License along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
+.. role:: command(strong)
+.. role:: subcommand(strong)
 
 =========================
 evm-chains-info
@@ -37,7 +40,7 @@ Ethereum Virtual Machine Blockchains Information Retrieval Tool
 Synopsis
 ========
 
-evm-chains-info *[options]* (*target-chain*)
+:command:`evm-chains-info` *[options]* (*target-chain*)
 
 
 Description
@@ -52,41 +55,68 @@ JSON format in the format provided by
 Options
 =======
 
--C target-command, --command target-command               Target command. It can be
-                                                          'get' or
-                                                          'set'.
+-C target-command, --command target-command
 
--i input-type, --input-type input-type                    Input type. It can be 'id' or 'name',
-                                                          'amount'.
+  Target command. It can be
+  *get* or *set*.
 
--o output-type, --output-type output-type                 Output type. It can be 'id', 'name',
-                                                          'rpc', 'explorers'.
 
--m retrieval-mode, --retrieval-mode retrieval-mode        It can be 'offline'.
+-i input-type, --input-type input-type
 
--u <y/n>, --user-level <y/n>                              Whether to look for the database in
-                                                          the user level configuration directory.
+  Input type. It can be *id* or *name*,
+  *amount*.
 
--d db-path --db-path db-path                              Path of the chains' info json file
-                                                          to be used for 'offline' retrieval
-                                                          mode. Can be input more than once.
 
--s selection-method --selection-method selection-method   When output type is 'rpc',
-                                                          selection criterion to use when
-                                                          more than one is available.
-                                                          It can be 'kirsh', 'random' or
-                                                          'all'.
+-o output-type, --output-type output-type
 
--k                                                        Whether to include, when output type
-                                                          is 'rpc', the ones requiring an api key.
+  Output type. It can be *id*, *name*,
+  *rpc*, *explorers*.
 
--a                                                        Retrieve results for all networks.
 
--h                                                        Displays help message.
+-m retrieval-mode, --retrieval-mode retrieval-mode
 
--c                                                        Enable color output
+  It can be *offline*.
 
--v                                                        Enable verbose output
+
+-u <y/n>, --user-level <y/n>
+
+  Whether to look for the database in
+  the user level configuration directory.
+
+-d db-path --db-path db-path
+
+  Path of the chains' info json file
+  be used for the *offline* retrieval
+  mode. Can be input more than once.
+
+-s selection-method --selection-method selection-method
+
+  When output type is *rpc*,
+  selection criterion to use when
+  more than one is available.
+  It can be *kirsh*, *random* or
+  *all*.
+
+-k
+
+  Whether to include, when output type
+  is *rpc*, the ones requiring an api key.
+
+-a
+
+  Retrieve results for all networks.
+
+-h
+
+  Displays help message.
+
+-c
+
+  Enable color output.
+
+-v
+
+  Enable verbose output
 
 
 Bugs
@@ -104,6 +134,7 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* evm-chains
+:man:`evm-chains`
+
 
 .. include:: variables.rst
