@@ -1,8 +1,8 @@
-# Encoding Tools manual
+# EVM Chains Info manual
 
-[Encoding Tools](
-  https://github.com/themartiancompany/encoding-tools)
-collection manuals.
+[EVM Chains Info](
+  https://evm-chains-info.humaninstrumentalityproject.org)
+manuals.
 
 ## Installation
 
@@ -19,7 +19,7 @@ the uncensorable
 [Ur](
   https://github.com/themartiancompany/ur)
 user repository and application store as
-`encoding-tools`.
+`evm-chains-info`.
 The source code is published on the
 [Ethereum Virtual Machine File System](
   https://github.com/themartiancompany/evmfs)
@@ -29,14 +29,14 @@ To install it from there just type
 
 ```bash
 ur \
-  encoding-tools
+  evm-chains-info
 ```
 
 A censorable HTTP Github mirror of the recipe published there,
 containing a full list of the software dependencies needed to run the
 tools is hosted on
-[encoding-tools-ur](
-  https://github.com/themartiancompany/encoding-tools-ur).
+[evm-chains-info-ur](
+  https://github.com/themartiancompany/evm-chains-info-ur).
 Be aware the mirror could go offline any time as Github and more
 in general all HTTP resources are inherently unstable and censorable.
 
