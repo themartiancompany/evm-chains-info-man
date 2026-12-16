@@ -26,7 +26,7 @@
 
 SHELL ?= bash
 _VERSION ?= 0.1.1.1.1
-_PROJECT=ur
+_PROJECT=evm-chains-info
 _DATA_TYPE ?= man
 _GHPAGES_CUSTOM_DOMAIN ?= true
 _DOMAIN_ROOT ?= humaninstrumentalityproject.org
